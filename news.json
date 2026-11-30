@@ -12,6 +12,16 @@
    "source": "산재TV 노무법인산재 (유튜브)"
   },
   {
+   "id": "sedaily-20119369",
+   "date": "2026-11-27",
+   "org": "gangbuk",
+   "type": "언론보도",
+   "title": "노동권익 보호부터 합창·AI 교육까지…서울시, 경비노동자 맞춤 지원 ‘호평’",
+   "summary": "서울시가 아파트 경비노동자를 위해 노동 상담, 노동인권교육, 합창·스마트폰·AI 교육 등을 운영하고 있다는 기사입니다. 서울 강북노동자복지관은 올해 경비노동자 대상 합창 프로그램을 24차례 운영했습니다.",
+   "url": "https://m.sedaily.com/article/20119369",
+   "source": "서울경제"
+  },
+  {
    "id": "yt-5PA1trudwro",
    "date": "2026-11-25",
    "org": "sanjae",
@@ -32,6 +42,16 @@
    "source": "산재TV 노무법인산재 (유튜브)"
   },
   {
+   "id": "newspim-20261119001252",
+   "date": "2026-11-20",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "[기고] 외국인주민 266만 명 시대, 이제는 '생산성'을 물어야 한다",
+   "summary": "정유석 재단법인 피플 이사장이 외국인력 정책을 도입 인원 중심이 아니라 산업별 생산성·근속·숙련 같은 성과 중심으로 평가해야 한다고 제안한 기고입니다.",
+   "url": "https://www.newspim.com/news/view/20261119001252",
+   "source": "뉴스핌"
+  },
+  {
    "id": "yt-piWNLsw_KUU",
    "date": "2026-11-20",
    "org": "sanjae",
@@ -40,6 +60,26 @@
    "summary": "",
    "url": "https://www.youtube.com/watch?v=piWNLsw_KUU",
    "source": "산재TV 노무법인산재 (유튜브)"
+  },
+  {
+   "id": "fdn-notice-1001",
+   "date": "2026-11-16",
+   "org": "gangbuk",
+   "type": "소식",
+   "title": "서울특별시 강북노동자복지관 입주단체 모집공고",
+   "summary": "재단법인 피플이 서울특별시 강북노동자복지관에 입주할 단체를 모집한다는 공고를 올렸습니다.",
+   "url": "https://www.peoplefoundation.or.kr/new/sub_about/news_notice.php?mode=view&number=1001&page=1&b_name=notice",
+   "source": "재단법인 피플 공지사항"
+  },
+  {
+   "id": "hearing-pyeongtaek-kgnews",
+   "date": "2026-11-15",
+   "org": "foundation",
+   "type": "기증",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "편한소리 보청기와 재단법인 피플이 평택시 저소득 가구에 약 3,500만 원 상당의 보청기를 정기적으로 지원하기로 했습니다.",
+   "url": "https://www.kgnews.net/news/articleView.html?idxno=429250",
+   "source": "광교신문"
   },
   {
    "id": "hearing-pyeongtaek-newsview",
@@ -60,6 +100,166 @@
    "summary": "편한소리 보청기와 재단법인 피플이 평택시 저소득 가구에 약 3,500만 원 상당의 보청기를 정기적으로 지원하기로 했습니다. 평택시는 읍·면·동 행정복지센터에서 신청을 받아 대상자를 선정할 예정입니다.",
    "url": "https://www.newspak.co.kr/news/article.html?no=314633",
    "source": "뉴스팍"
+  },
+  {
+   "id": "hearing-pyeongtaek-pinpoint",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "기증",
+   "title": "피플, 3500만 상당 보청기 평택시에 정기 지원",
+   "summary": "편한소리 보청기와 재단법인 피플이 평택시 저소득 가구에 약 3,500만 원 상당의 보청기 4대를 정기적으로 지원합니다. 평택시는 읍·면·동을 통해 신청을 받아 대상자를 선정합니다.",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=503879",
+   "source": "핀포인트뉴스"
+  },
+  {
+   "id": "hearing-pyeongtaek-webeconomy",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "기증",
+   "title": "편한소리 보청기·재단법인 피플, 평택시에 3천500만 원 상당 보청기 정기 지원",
+   "summary": "편한소리 보청기와 재단법인 피플이 평택시 저소득 가구에 약 3,500만 원 상당의 보청기 4대를 정기적으로 지원합니다. 평택시는 읍·면·동을 통해 신청을 받아 대상자를 선정합니다.",
+   "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2375008",
+   "source": "웹이코노미"
+  },
+  {
+   "id": "hearing-pyeongtaek-ghnews",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "기증",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "편한소리 보청기와 재단법인 피플이 평택시 저소득 가구에 약 3,500만 원 상당의 보청기 4대를 정기적으로 지원합니다. 평택시는 읍·면·동을 통해 신청을 받아 대상자를 선정합니다.",
+   "url": "https://www.ghnews.net/news/article.html?no=251361",
+   "source": "경기헤드뉴스"
+  },
+  {
+   "id": "hearing-pyeongtaek-eroun",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "기증",
+   "title": "재단법인피플 · 편한소리보청기, 평택시에 3500만원 상당 현물 기탁",
+   "summary": "재단법인 피플과 편한소리보청기가 평택시 저소득층과 장애인을 위해 약 3,500만 원 규모의 물품을 기부했습니다. 12일 평택시청에서 전달식이 열렸으며, 지난달 맺은 업무협약에 따른 첫 후속 사업입니다.",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=95354",
+   "source": "이로운넷"
+  },
+  {
+   "id": "hearing-pyeongtaek-surprise",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "기증",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "편한소리 보청기와 재단법인 피플이 평택시 저소득 가구에 약 3,500만 원 상당의 보청기를 정기적으로 지원하기로 했습니다.",
+   "url": "http://www.surprisenews.kr/news/articleView.html?idxno=724680",
+   "source": "서프라이즈뉴스"
+  },
+  {
+   "id": "pc-w-261113",
+   "date": "2026-11-13",
+   "org": "peoplencom",
+   "type": "소식",
+   "title": "11월 13일 불용PC 수거 (축산환경관리원·신용보증기금)",
+   "summary": "11월 13일 대전 연구개발특구진흥재단 '사랑의 나눔 PC' 사업으로 축산환경관리원의 불용PC를, 대구혁신도시 공공기관 ESG 자원순환 협의체 사업으로 신용보증기금의 불용PC를 수거했습니다.",
+   "url": "https://www.peoplenc.co.kr/sub6/6_2.php",
+   "source": "피플앤컴 홈페이지"
+  },
+  {
+   "id": "hearing-pyeongtaek-gheadline",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "평택의 편한소리 보청기와 재단법인 피플이 평택시 저소득 가구에 약 3,500만 원 상당의 보청기를 정기적으로 지원한다는 소식입니다.",
+   "url": "https://www.gheadline.co.kr/news/article.html?no=635539",
+   "source": "경기헤드라인"
+  },
+  {
+   "id": "hearing-pyeongtaek-sisamirae",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "평택의 편한소리 보청기와 재단법인 피플이 평택시 저소득 가구에 약 3,500만 원 상당의 보청기를 정기적으로 지원한다는 소식입니다.",
+   "url": "https://www.sisamirae.com/news/article.html?no=564751",
+   "source": "시사미래신문"
+  },
+  {
+   "id": "morningtoday-129305",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "편한소리 보청기와 재단법인 피플이 평택시 저소득 가구에 약 3,500만 원 상당의 보청기를 정기적으로 지원합니다. 평택시는 읍·면·동 행정복지센터를 통해 신청을 받아 대상자를 선정합니다.",
+   "url": "http://www.morningtoday.co.kr/129305",
+   "source": "모닝투데이"
+  },
+  {
+   "id": "hearing-pyeongtaek-post24",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "재단법인 피플과 편한소리 보청기가 평택시 저소득 가구 중 청각 지원이 필요한 이들에게 약 3,500만 원 상당의 보청기를 정기적으로 지원하기로 했다.",
+   "url": "https://www.post24.kr/389106",
+   "source": "포스트24"
+  },
+  {
+   "id": "hearing-pyeongtaek-liberalmedia",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "재단법인 피플과 편한소리 보청기가 평택시 저소득 가구 중 청각 지원이 필요한 이들에게 약 3,500만 원 상당의 보청기를 정기적으로 지원하기로 했다.",
+   "url": "https://www.liberalmedia.co.kr/news/article.html?no=395257",
+   "source": "리버럴미디어"
+  },
+  {
+   "id": "hearing-pyeongtaek-kkmnews",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "재단법인 피플과 편한소리 보청기가 평택시 저소득 가구 중 청각 지원이 필요한 이들에게 약 3,500만 원 상당의 보청기를 정기적으로 지원하기로 했다.",
+   "url": "https://www.kkmnews.com/news/article.html?no=304861",
+   "source": "케이부동산뉴스"
+  },
+  {
+   "id": "hearing-pyeongtaek-kisnews",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "재단법인 피플과 편한소리 보청기가 평택시 저소득 가구 중 청각 지원이 필요한 이들에게 약 3,500만 원 상당의 보청기를 정기적으로 지원하기로 했다.",
+   "url": "https://www.kisnews.net/739073",
+   "source": "한국산업안전뉴스"
+  },
+  {
+   "id": "hearing-pyeongtaek-kgfnews",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "재단법인 피플과 편한소리 보청기가 평택시 저소득 가구 중 청각 지원이 필요한 이들에게 약 3,500만 원 상당의 보청기를 정기적으로 지원하기로 했다.",
+   "url": "https://www.kgfnews.com/news/article.html?no=495849",
+   "source": "한국글로벌뉴스"
+  },
+  {
+   "id": "hearing-pyeongtaek-newsgg",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "재단법인 피플과 편한소리 보청기가 평택시 저소득 가구 중 청각 지원이 필요한 이들에게 약 3,500만 원 상당의 보청기를 정기적으로 지원하기로 했다.",
+   "url": "https://www.newsgg.net/news/article.html?no=479100",
+   "source": "뉴스라이트"
+  },
+  {
+   "id": "foundation-ggtopnews-256152",
+   "date": "2026-11-13",
+   "org": "foundation",
+   "type": "기증",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "재단법인 피플과 편한소리 보청기가 평택시 저소득 가구에 약 3,500만 원 상당의 보청기를 정기적으로 지원하기로 했다.",
+   "url": "https://www.ggtopnews.com/news/article.html?no=256152",
+   "source": "경기탑뉴스"
   },
   {
    "id": "foundation-notice-998",
@@ -322,6 +522,16 @@
    "source": "산재TV 노무법인산재 (유튜브)"
   },
   {
+   "id": "2026-1016-forum34-eroun",
+   "date": "2026-10-16",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "피지컬 AI의 진격… 안전보건의 미래, 선제적 리스크 관리와 실증에 달렸다",
+   "summary": "재단법인 피플(미래일터안전보건포럼)이 2026 한국건설·안전박람회에서 제34회 미래일터안전보건포럼을 열어 피지컬 AI 시대의 안전 검증, 사이버 보안, 단계별 실증 체계를 논의했습니다.",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=92585",
+   "source": "이로운넷"
+  },
+  {
    "id": "2026-1015-forum34",
    "date": "2026-10-15",
    "org": "foundation",
@@ -330,6 +540,16 @@
    "summary": "2026 건설안전박람회와 함께 킨텍스 제1전시장 301호에서 열린 포럼입니다.",
    "url": "https://www.newsprime.co.kr/news/article/?no=751170",
    "source": "프라임경제"
+  },
+  {
+   "id": "2026-1015-forum34-outsourcing",
+   "date": "2026-10-15",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "피지컬 AI 시대 리스크 관리 해법은? 산업현장 안전관리 방안 논의 열려",
+   "summary": "재단법인 피플이 킨텍스에서 제34회 미래일터안전보건포럼을 열고 피지컬 AI 도입에 따른 리스크 관리 방안을 논의했습니다.",
+   "url": "https://www.outsourcing.co.kr/news/articleView.html?idxno=204080",
+   "source": "아웃소싱타임스"
   },
   {
    "id": "2026-1014-mou-saveworld",
@@ -4330,6 +4550,16 @@
    "summary": "더나은미래 보도. 노무법인 태양의 난청 근로자 산재 상담·보청기 지원 활동 관련 기사로 보입니다(본문 자동 확인 불가).",
    "url": "https://www.futurechosun.com/archives/106457",
    "source": "더나은미래"
+  },
+  {
+   "id": "ggpyeonghwa-628744",
+   "date": "",
+   "org": "foundation",
+   "type": "언론보도",
+   "title": "편한소리 보청기와 재단법인 피플, 평택시에 보청기 정기 지원",
+   "summary": "",
+   "url": "https://www.ggpyeonghwa.com/628744",
+   "source": "경기평화신문"
   }
  ],
  "orgs": {
