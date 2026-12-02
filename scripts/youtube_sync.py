@@ -1,22 +1,34 @@
-"""산재TV(노무법인산재) 유튜브 새 영상을 news.json에 자동으로 추가합니다.
+"""피플그룹 기관들의 유튜브 새 영상을 news.json에 자동으로 추가합니다.
 
-- 유튜브 채널 RSS(최근 영상 약 15개)를 읽어, news.json에 없는 영상만 추가합니다.
+- 아래 CHANNELS에 적힌 채널의 유튜브 목록(채널마다 최근 영상 약 15개)을 읽어,
+  news.json에 없는 영상만 추가합니다.
 - rejected.json에 있는 주소(내려 달라고 한 소식)는 다시 추가하지 않습니다.
 - 기존 항목은 절대 지우거나 바꾸지 않습니다.
+- 채널 하나가 안 열려도 나머지 채널은 그대로 처리합니다.
+
+채널을 더 넣고 싶으면 CHANNELS에 한 줄을 추가하면 됩니다.
+  (채널 ID, 기관 키, 제목 앞에 붙일 말머리, 출처 이름)
+기관 키: foundation 재단법인 피플 · sanjae 노무법인 산재 · somang 노무법인 소망
+        taeyang 노무법인 태양 · road 노무법인 길 · gangbuk 강북노동자복지관
+        peoplencom 피플앤컴 · dream 피플앤드림 · medi 피플메디
 """
 import json
 import re
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-CHANNEL_ID = "UCEAErnUNunr3EjphGoA4eEg"
-FEEDS = [
-    f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}",
-    f"https://www.youtube.com/feeds/videos.xml?playlist_id=UU{CHANNEL_ID[2:]}",
+CHANNELS = [
+    ("UCEAErnUNunr3EjphGoA4eEg", "sanjae", "[산재TV]", "산재TV 노무법인산재 (유튜브)"),
+    ("UCh6o3l3JgYMqbvp1THo2W6Q", "taeyang", "[산재의 태양]", "산재의 태양 노무법인 태양 (유튜브)"),
+    ("UC93w4jTsmAMh0KrjYFnK6SA", "foundation", "[미래일터안전보건포럼]", "미래일터안전보건포럼 (유튜브)"),
+    ("UCqL44OjUD5kdztKwVyIXnaw", "foundation", "[피플방송]", "피플방송 재단법인 피플 (유튜브)"),
 ]
+VIDEO_TYPE = "영상"
+
 ROOT = Path(__file__).resolve().parent.parent
 NEWS = ROOT / "news.json"
 REJECTED = ROOT / "rejected.json"
@@ -33,12 +45,15 @@ def video_id_of(url):
     return m.group(1) if m else None
 
 
-def fetch_feed():
+def fetch_feed(channel_id):
     """유튜브 목록 주소가 가끔 일시적으로 404를 내므로, 주소 두 개를 번갈아 몇 번 시도합니다."""
-    import time
+    feeds = [
+        f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}",
+        f"https://www.youtube.com/feeds/videos.xml?playlist_id=UU{channel_id[2:]}",
+    ]
     last = None
-    for attempt in range(3):
-        for url in FEEDS:
+    for _ in range(3):
+        for url in feeds:
             try:
                 req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (peoplegroup-news feed reader)"})
                 with urllib.request.urlopen(req, timeout=30) as r:
@@ -47,7 +62,7 @@ def fetch_feed():
                 last = e
                 print("목록 읽기 실패:", url, e)
         time.sleep(10)
-    print("유튜브 목록을 이번에는 못 읽었어요. 다음 실행 때 다시 시도합니다:", last)
+    print("이 채널 목록을 이번에는 못 읽었어요. 다음 실행 때 다시 시도합니다:", channel_id, last)
     return None
 
 
@@ -69,42 +84,43 @@ def parse(xml_bytes):
     return out
 
 
-def main(feed_file=None):
-    xml_bytes = Path(feed_file).read_bytes() if feed_file else fetch_feed()
-    if not xml_bytes:
-        return
-    videos = parse(xml_bytes)
-    if not videos:
-        print("영상 목록이 비어 있음 - 변경 없음")
-        return
-
-    raw = NEWS.read_text(encoding="utf-8")
-    data = json.loads(raw)
+def main():
+    data = json.loads(NEWS.read_text(encoding="utf-8"))
     items = data["items"]
 
     known = {video_id_of(i.get("url")) for i in items} - {None}
     known |= {i.get("id", "")[3:] for i in items if i.get("id", "").startswith("yt-")}
     if REJECTED.exists():
         for r in json.loads(REJECTED.read_text(encoding="utf-8")):
-            v = video_id_of(r if isinstance(r, str) else r.get("url"))
+            v = video_id_of(r if isinstance(r, str) else (r or {}).get("url"))
             if v:
                 known.add(v)
 
     added = []
-    for v in videos:
-        if v["vid"] in known:
+    for channel_id, org, prefix, source in CHANNELS:
+        xml_bytes = fetch_feed(channel_id)
+        if not xml_bytes:
             continue
-        added.append({
-            "id": f"yt-{v['vid']}",
-            "date": v["date"],
-            "org": "sanjae",
-            "type": "소식",
-            "title": f"[산재TV] {v['title']}",
-            "summary": "",
-            "url": f"https://www.youtube.com/watch?v={v['vid']}",
-            "source": "산재TV 노무법인산재 (유튜브)",
-        })
-        known.add(v["vid"])
+        try:
+            videos = parse(xml_bytes)
+        except ET.ParseError as e:
+            print("목록 해석 실패:", channel_id, e)
+            continue
+        for v in videos:
+            if v["vid"] in known:
+                continue
+            title = v["title"] if v["title"].startswith(prefix) else f"{prefix} {v['title']}"
+            added.append({
+                "id": f"yt-{v['vid']}",
+                "date": v["date"],
+                "org": org,
+                "type": VIDEO_TYPE,
+                "title": title,
+                "summary": "",
+                "url": f"https://www.youtube.com/watch?v={v['vid']}",
+                "source": source,
+            })
+            known.add(v["vid"])
 
     if not added:
         print("새 영상 없음")
@@ -122,4 +138,4 @@ def main(feed_file=None):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else None)
+    main()
