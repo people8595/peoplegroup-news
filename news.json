@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "items": [
+  {
+   "id": "yt-8Ck9eoBWaFo",
+   "date": "2026-12-03",
+   "org": "sanjae",
+   "type": "영상",
+   "title": "[산재TV] 소음성 난청, 기준 다 채워도 산재 안 될 수 있다?",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=8Ck9eoBWaFo",
+   "source": "산재TV 노무법인산재 (유튜브)"
+  },
+  {
+   "id": "yt-anARVfhujCk",
+   "date": "2026-12-02",
+   "org": "taeyang",
+   "type": "영상",
+   "title": "[산재의 태양] [산재 처리 방법] 금속 주조 주철 주물공 직업병 보상 신청하려면",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=anARVfhujCk",
+   "source": "산재의 태양 노무법인 태양 (유튜브)"
+  },
   {
    "id": "yt-sD-bn7k9idc",
    "date": "2026-12-01",
