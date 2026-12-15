@@ -224,7 +224,7 @@
   {
    "id": "fdn-notice-1001",
    "date": "2026-11-16",
-   "org": "gangbuk",
+   "org": "foundation",
    "type": "소식",
    "title": "서울특별시 강북노동자복지관 입주단체 모집공고",
    "summary": "재단법인 피플이 서울특별시 강북노동자복지관에 입주할 단체를 모집한다는 공고를 올렸습니다.",
@@ -752,16 +752,6 @@
    "source": "뉴시안"
   },
   {
-   "id": "2026-0810-myanmar",
-   "date": "2026-08-10",
-   "org": "foundation",
-   "type": "교류",
-   "title": "미얀마 고용노동부·주미얀마 대한민국 대사관 방문",
-   "summary": "재단법인 피플을 소개하고 미얀마 인력 교류와 협력 방안을 논의했습니다.",
-   "url": "",
-   "source": "재단 브로슈어"
-  },
-  {
    "id": "2026-0803-e7book",
    "date": "2026-08-03",
    "org": "foundation",
@@ -962,16 +952,6 @@
    "source": "프라임경제"
   },
   {
-   "id": "2026-0401-fwcenter",
-   "date": "2026-04-01",
-   "org": "foundation",
-   "type": "소식",
-   "title": "외국인 노동자 고충상담센터 개소",
-   "summary": "외국인 노동자의 고충을 상담하는 센터를 열었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "pf-notice-949",
    "date": "2026-03-25",
    "org": "foundation",
@@ -1152,16 +1132,6 @@
    "source": "피플앤컴 언론보도자료"
   },
   {
-   "id": "2025-1115-edu-a",
-   "date": "2025-11-15",
-   "org": "foundation",
-   "type": "수상",
-   "title": "산업안전보건교육기관 평가 A등급 획득",
-   "summary": "재단의 안전보건교육기관이 평가에서 A등급을 받았습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "gb-gl-4539",
    "date": "2025-11-06",
    "org": "gangbuk",
@@ -1262,16 +1232,6 @@
    "source": "강북노동자복지관 홈페이지"
   },
   {
-   "id": "2025-10-chair",
-   "date": "2025-10",
-   "org": "foundation",
-   "type": "소식",
-   "title": "제5대 정유석 이사장 취임",
-   "summary": "재단 설립자인 정유석 이사장이 제5대 이사장으로 취임했습니다.",
-   "url": "",
-   "source": "재단 브로슈어"
-  },
-  {
    "id": "pc-h-2025-10",
    "date": "2025-10",
    "org": "peoplencom",
@@ -1312,16 +1272,6 @@
    "source": "프라임경제"
   },
   {
-   "id": "2025-0924-seasonal",
-   "date": "2025-09-24",
-   "org": "foundation",
-   "type": "행사",
-   "title": "계절근로자 제도 개선 국회 토론회 주관",
-   "summary": "계절근로자 제도 개선 방안을 논의하는 국회 토론회를 주관했습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "pf-언론보도-2025-09-24-0",
    "date": "2025-09-24",
    "org": "foundation",
@@ -1330,16 +1280,6 @@
    "summary": "",
    "url": "https://m.newspim.com/news/view/20250924000998",
    "source": "뉴스핌"
-  },
-  {
-   "id": "2025-0917-cforum3",
-   "date": "2025-09-17",
-   "org": "foundation",
-   "type": "행사",
-   "title": "제3차 건설 포럼 – 화재·폭발 위험 예방",
-   "summary": "건설 현장의 화재·폭발 위험 예방을 주제로 세 번째 건설 포럼을 열었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
   },
   {
    "id": "gb-vd-4520",
@@ -1360,16 +1300,6 @@
    "summary": "AI 입문클래스 수강생 작품 전시회 영상입니다.",
    "url": "https://4gbw.org/sub_facility/video.php?mode=view&number=4519&page=1&b_name=video&cate1=",
    "source": "강북노동자복지관 홈페이지"
-  },
-  {
-   "id": "2025-0904-army-oh",
-   "date": "2025-09-04",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[기고] 중대재해처벌법 적용하에서 국방안전관리체계 발전 제언",
-   "summary": "군 안전보건연구센터 오정일 센터장의 기고입니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_research/r3_press.php?mode=view&number=934&page=1&b_name=army_press",
-   "source": "군 안전보건연구센터 언론보도"
   },
   {
    "id": "pf-언론보도-2025-09-04-0",
@@ -1422,16 +1352,6 @@
    "source": "산재TV 노무법인산재 (유튜브)"
   },
   {
-   "id": "2025-08-kiip",
-   "date": "2025-08",
-   "org": "foundation",
-   "type": "교육",
-   "title": "2025년 2학기 사회통합프로그램 수료",
-   "summary": "법무부 사회통합프로그램(2025.5.14~8.7) 과정 수료 소식입니다.",
-   "url": "https://peoplefoundation.or.kr/new/main/index.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "pc-h-2025-08",
    "date": "2025-08",
    "org": "peoplencom",
@@ -1452,16 +1372,6 @@
    "source": "안전정보"
   },
   {
-   "id": "2025-0722-cforum2",
-   "date": "2025-07-22",
-   "org": "foundation",
-   "type": "행사",
-   "title": "제2차 건설 포럼 – 비계 위험",
-   "summary": "건설 현장 비계 작업의 위험을 주제로 두 번째 건설 포럼을 열었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "pf-언론보도-2025-07-18-0",
    "date": "2025-07-18",
    "org": "foundation",
@@ -1470,26 +1380,6 @@
    "summary": "'고위험 기인물 건설기계·장비 사고예방을 위한 전략'을 주제로 열렸습니다.",
    "url": "http://m.safetyin.co.kr/news/articleView.html?idxno=21623",
    "source": "안전정보"
-  },
-  {
-   "id": "2025-0708-month",
-   "date": "2025-07-08",
-   "org": "foundation",
-   "type": "행사",
-   "title": "2025 산업안전보건의 달 세미나",
-   "summary": "킨텍스 제2전시장 401호에서 산업안전보건의 달 세미나를 열었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_about_forumList.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
-   "id": "2025-0702-cforum1",
-   "date": "2025-07-02",
-   "org": "foundation",
-   "type": "행사",
-   "title": "제1차 건설 포럼 – 건설기계·장비",
-   "summary": "건설기계·장비 안전을 주제로 첫 건설 포럼을 열었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
   },
   {
    "id": "pc-h-2025-07",
@@ -1532,16 +1422,6 @@
    "source": "산재TV 노무법인산재 (유튜브)"
   },
   {
-   "id": "2025-0623-sem",
-   "date": "2025-06-23",
-   "org": "foundation",
-   "type": "교육",
-   "title": "미래일터안전보건포럼 2025-1차 세미나",
-   "summary": "재단법인 피플 교육장에서 열린 2025년 첫 세미나입니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_about_forumList.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "gb-vd-4504",
    "date": "2025-06-22",
    "org": "gangbuk",
@@ -1574,7 +1454,7 @@
   {
    "id": "2025-0519-taebaek",
    "date": "2025-05-19",
-   "org": "sanjae",
+   "org": "foundation",
    "type": "소식",
    "title": "미래내일 일경험 – 노무법인 산재(태백) 운영계획",
    "summary": "강원도 태백에서 노무법인 산재와 함께하는 일경험 프로그램 운영계획을 공개했습니다.",
@@ -1640,16 +1520,6 @@
    "summary": "수원고등학교와 한국희귀필수의약품센터의 불용PC를 수거했습니다.",
    "url": "https://www.peoplenc.co.kr/sub1/1_5.php",
    "source": "피플앤컴 홈페이지"
-  },
-  {
-   "id": "2025-0425-conf",
-   "date": "2025-04-25",
-   "org": "foundation",
-   "type": "행사",
-   "title": "산업재해근로자의 날 기념 안전보건 컨퍼런스",
-   "summary": "중소기업중앙회 상생홀에서 산업재해근로자의 날 기념 컨퍼런스를 열었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_about_forumList.php",
-   "source": "재단법인 피플 홈페이지"
   },
   {
    "id": "2025-0422-ilg1",
@@ -1832,16 +1702,6 @@
    "source": "강북노동자복지관 홈페이지"
   },
   {
-   "id": "2025-0217-hsi",
-   "date": "2025-02-17",
-   "org": "foundation",
-   "type": "소식",
-   "title": "국방 HSI 연구센터 개소",
-   "summary": "국방 분야 인간-시스템 통합(HSI) 연구센터를 열었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "pf-언론보도-2025-02-17-0",
    "date": "2025-02-17",
    "org": "foundation",
@@ -1912,16 +1772,6 @@
    "source": "아웃소싱타임스"
   },
   {
-   "id": "2024-1231-award",
-   "date": "2024-12-31",
-   "org": "foundation",
-   "type": "수상",
-   "title": "미래내일 일경험 사업 고용노동부 장관 표창",
-   "summary": "미래내일 일경험 사업 운영 성과로 장관 표창을 받았습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "pf-언론보도-2024-12-31-0",
    "date": "2024-12-31",
    "org": "foundation",
@@ -1942,6 +1792,16 @@
    "source": "재단법인 피플 공지사항"
   },
   {
+   "id": "fdn-notice-893",
+   "date": "2024-12-30",
+   "org": "foundation",
+   "type": "행사",
+   "title": "인터넷안전보건신문_인터뷰_김태옥 공동대표_미래일터안전포럼",
+   "summary": "",
+   "url": "https://www.peoplefoundation.or.kr/new/sub_about/news_notice.php?mode=view&number=893&page=1&b_name=notice",
+   "source": "재단법인 피플 공지사항"
+  },
+  {
    "id": "pf-언론보도-2024-12-26-0",
    "date": "2024-12-26",
    "org": "foundation",
@@ -1950,26 +1810,6 @@
    "summary": "성남시 관내 기업의 산업안전 문화 정착과 준법경영 강화를 위한 협약입니다.",
    "url": "https://www.newsprime.co.kr/news/article/?no=668740",
    "source": "프라임경제"
-  },
-  {
-   "id": "2024-1224-mou-seongnam",
-   "date": "2024-12-24",
-   "org": "foundation",
-   "type": "MOU",
-   "title": "성남 지역 산업진흥 기관 등과 상호협력 협약",
-   "summary": "성남 지역 기관들과 상호협력 협약을 맺었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
-   "id": "2024-1218-kiip",
-   "date": "2024-12-18",
-   "org": "foundation",
-   "type": "소식",
-   "title": "법무부 이민자 사회통합프로그램 운영기관 선정",
-   "summary": "법무부로부터 이민자 사회통합프로그램 운영기관으로 선정됐습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
   },
   {
    "id": "pc-h-2024-12",
@@ -1990,16 +1830,6 @@
    "summary": "",
    "url": "https://www.youtube.com/watch?v=mF6Tx1vBQPc",
    "source": "미래일터안전보건포럼 (유튜브)"
-  },
-  {
-   "id": "2024-1125-sem",
-   "date": "2024-11-25",
-   "org": "foundation",
-   "type": "교육",
-   "title": "미래일터안전보건포럼 2024-1 세미나",
-   "summary": "재단법인 피플 교육장에서 세미나를 열었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_about_forumList.php",
-   "source": "재단법인 피플 홈페이지"
   },
   {
    "id": "pf-언론보도-2024-11-25-0",
@@ -2094,21 +1924,11 @@
   {
    "id": "2024-1024-gb-tenant2",
    "date": "2024-10-24",
-   "org": "gangbuk",
+   "org": "foundation",
    "type": "소식",
    "title": "서울시 강북노동자복지관 입주단체 2차 모집",
    "summary": "강북노동자복지관에 입주할 단체를 추가로 모집했습니다.",
    "url": "https://www.peoplefoundation.or.kr/new/sub_about/news_notice.php?mode=view&number=879&page=1&b_name=notice",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
-   "id": "2024-1022-forum31",
-   "date": "2024-10-22",
-   "org": "foundation",
-   "type": "행사",
-   "title": "제31회 미래일터안전보건포럼 'AI 기반 안전보건 기술, 활성화 길을 찾다'",
-   "summary": "AI 기반 안전보건 기술의 활성화 방안을 논의했습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_about_forumList.php",
    "source": "재단법인 피플 홈페이지"
   },
   {
@@ -2120,16 +1940,6 @@
    "summary": "",
    "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=232947",
    "source": "안전신문"
-  },
-  {
-   "id": "2024-1010-mou-ai",
-   "date": "2024-10-10",
-   "org": "foundation",
-   "type": "MOU",
-   "title": "한국인공지능데이터과학협회와 업무협약",
-   "summary": "인공지능·데이터 분야 협력을 위한 협약을 맺었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
   },
   {
    "id": "pc-h-2024-10",
@@ -2154,7 +1964,7 @@
   {
    "id": "2024-0923-gb-tenant",
    "date": "2024-09-23",
-   "org": "gangbuk",
+   "org": "foundation",
    "type": "소식",
    "title": "서울시 강북노동자복지관 입주단체 모집",
    "summary": "강북노동자복지관 입주단체 모집 공고를 냈습니다.",
@@ -2312,16 +2122,6 @@
    "source": "아웃소싱타임스"
   },
   {
-   "id": "2024-0603-mou-kpla",
-   "date": "2024-06-03",
-   "org": "foundation",
-   "type": "MOU",
-   "title": "한국공인노무사회와 일경험 사업 협약",
-   "summary": "미래내일 일경험 사업을 위해 한국공인노무사회와 협약을 맺었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "pf-언론보도-2024-06-03-0",
    "date": "2024-06-03",
    "org": "foundation",
@@ -2380,26 +2180,6 @@
    "summary": "당시 재단법인 피플 이영순 이사장 인터뷰입니다.",
    "url": "https://www.newspim.com/news/view/20240424000261",
    "source": "뉴스핌"
-  },
-  {
-   "id": "2024-0418-army",
-   "date": "2024-04-18",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "사단 창설지 찾고 안전리더십 교육으로 '군인정신·안전 의식' 다져",
-   "summary": "군 안전보건연구센터 관련 보도입니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_research/r3_press.php?mode=view&number=845&page=1&b_name=army_press",
-   "source": "군 안전보건연구센터 언론보도"
-  },
-  {
-   "id": "2024-0418-mou-env",
-   "date": "2024-04-18",
-   "org": "foundation",
-   "type": "MOU",
-   "title": "환경일보와 상호협력 협약",
-   "summary": "환경일보와 협력 협약을 맺었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
   },
   {
    "id": "pf-언론보도-2024-04-18-0",
@@ -2482,16 +2262,6 @@
    "source": "피플앤컴 홈페이지"
   },
   {
-   "id": "2024-0325-mou-food",
-   "date": "2024-03-25",
-   "org": "foundation",
-   "type": "MOU",
-   "title": "식품제조 관련 협회와 상호협력 협약",
-   "summary": "식품제조 분야 협회와 협력 협약을 맺었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "pf-언론보도-2024-03-25-0",
    "date": "2024-03-25",
    "org": "foundation",
@@ -2500,16 +2270,6 @@
    "summary": "성남 식품기업 모임 (사)우리식품제조협업인협회와 산업안전 경영 협력 협약을 맺었습니다.",
    "url": "https://ceoinsight.kr/forum/view/279520",
    "source": "CEO인사이트"
-  },
-  {
-   "id": "2024-0314-ilg",
-   "date": "2024-03-14",
-   "org": "foundation",
-   "type": "MOU",
-   "title": "고용노동부 미래내일 일경험 사업 협약",
-   "summary": "고용노동부와 미래내일 일경험 사업 협약을 맺었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
   },
   {
    "id": "2024-0310-mou-cricket",
@@ -2550,26 +2310,6 @@
    "summary": "",
    "url": "https://www.newsprime.co.kr/news/article/?no=631381",
    "source": "프라임경제"
-  },
-  {
-   "id": "2024-0301-boryeong",
-   "date": "2024-03-01",
-   "org": "foundation",
-   "type": "소식",
-   "title": "보령 산재노동자 상담소 개소",
-   "summary": "충남 보령에 산재노동자 상담소를 열었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
-   "id": "2024-0201-mungyeong",
-   "date": "2024-02-01",
-   "org": "foundation",
-   "type": "소식",
-   "title": "문경 산재노동자 상담소 개소",
-   "summary": "경북 문경에 산재노동자 상담소를 열었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
   },
   {
    "id": "yt-ywZ3BbErM1M",
@@ -2614,7 +2354,7 @@
   {
    "id": "2023-1205-gb-hire",
    "date": "2023-12-05",
-   "org": "gangbuk",
+   "org": "foundation",
    "type": "소식",
    "title": "서울시 강북노동자복지관 관장·직원 채용",
    "summary": "강북노동자복지관 개관을 앞두고 관장과 직원을 채용했습니다.",
@@ -2662,26 +2402,6 @@
    "source": "피플앤컴 홈페이지"
   },
   {
-   "id": "2023-1113-sem4",
-   "date": "2023-11-13",
-   "org": "foundation",
-   "type": "교육",
-   "title": "2023-4차 안전보건세미나",
-   "summary": "재단법인 피플 교육장에서 열렸습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_about_forumList.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
-   "id": "2023-1106-sem3",
-   "date": "2023-11-06",
-   "org": "foundation",
-   "type": "교육",
-   "title": "2023-3차 안전보건세미나 '안전문화 정착 방향'",
-   "summary": "안전문화 정착 방향을 주제로 세미나를 열었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_about_forumList.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "yt-2pBv-1-B7NI",
    "date": "2023-11-03",
    "org": "taeyang",
@@ -2710,16 +2430,6 @@
    "summary": "",
    "url": "https://www.youtube.com/watch?v=nEH_NyAMPwA",
    "source": "산재의 태양 노무법인 태양 (유튜브)"
-  },
-  {
-   "id": "2023-1026-forum29",
-   "date": "2023-10-26",
-   "org": "foundation",
-   "type": "행사",
-   "title": "제29회 포럼 '안전문화 확산을 통한 안전 해군 건설'",
-   "summary": "위험성평가 체계 정착 방안을 중심으로 서울해군호텔에서 열렸습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_about_forumList.php",
-   "source": "재단법인 피플 홈페이지"
   },
   {
    "id": "yt-R2bLccdlxzs",
@@ -2854,7 +2564,7 @@
   {
    "id": "pf-notice-765",
    "date": "2023-09-24",
-   "org": "gangbuk",
+   "org": "foundation",
    "type": "소식",
    "title": "재단법인 피플, 서울시 강북노동자복지관 수탁기관 선정",
    "summary": "",
@@ -2900,16 +2610,6 @@
    "summary": "",
    "url": "https://www.peoplefoundation.or.kr/new/sub_about/news_notice.php?mode=view&number=756&page=1&b_name=notice",
    "source": "재단법인 피플 공지사항"
-  },
-  {
-   "id": "2023-0904-sem2",
-   "date": "2023-09-04",
-   "org": "foundation",
-   "type": "교육",
-   "title": "2023-2차 안전보건세미나 '스마트안전기술 도입의 문제점과 적용 성공사례'",
-   "summary": "스마트안전기술의 현장 적용 사례를 다뤘습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_about_forumList.php",
-   "source": "재단법인 피플 홈페이지"
   },
   {
    "id": "pc-h-2023-09",
@@ -3042,16 +2742,6 @@
    "source": "재단법인 피플 홈페이지"
   },
   {
-   "id": "2023-0704-mou-duytan",
-   "date": "2023-07-04",
-   "org": "foundation",
-   "type": "MOU",
-   "title": "베트남 다낭 주이떤대학교와 MOU",
-   "summary": "베트남 다낭의 주이떤대학교와 교류 협약을 맺었습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "pc-h-2023-07",
    "date": "2023-07",
    "org": "peoplencom",
@@ -3172,6 +2862,16 @@
    "source": "피플방송 재단법인 피플 (유튜브)"
   },
   {
+   "id": "fdn-notice-677",
+   "date": "2023-04-20",
+   "org": "foundation",
+   "type": "행사",
+   "title": "2023.04.28 세계산재노동자 추모일 기념 국제세미나 보도자료",
+   "summary": "",
+   "url": "https://www.peoplefoundation.or.kr/new/sub_about/news_notice.php?mode=view&number=677&page=1&b_name=notice",
+   "source": "재단법인 피플 공지사항"
+  },
+  {
    "id": "yt-PEXJInsng3M",
    "date": "2023-04-18",
    "org": "foundation",
@@ -3222,16 +2922,6 @@
    "source": "피플앤컴 홈페이지"
   },
   {
-   "id": "2023-0331-kosha",
-   "date": "2023-03-31",
-   "org": "foundation",
-   "type": "소식",
-   "title": "안전보건공단 안전문화 확산 사업 지원 선정",
-   "summary": "안전보건공단의 안전문화 확산 사업 지원을 받게 됐습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "2023-0329-interview",
    "date": "2023-03-29",
    "org": "foundation",
@@ -3250,26 +2940,6 @@
    "summary": "",
    "url": "https://safetyin.co.kr/news/articleView.html?idxno=16938",
    "source": "안전정보"
-  },
-  {
-   "id": "pf-홍보마당-2023-03-27-0",
-   "date": "2023-03-27",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포토] 제53회 정기이사회",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/news_photo.php?mode=view&number=633&page=1&b_name=photo",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2023-03-27-1",
-   "date": "2023-03-27",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[재단법인 피플뉴스] 근로복지공단 사회적응프로그램 최우수기관 선정",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/news_photo.php?mode=view&number=631&page=1&b_name=photo",
-   "source": "재단법인 피플 홍보마당"
   },
   {
    "id": "pf-notice-634",
@@ -3322,16 +2992,6 @@
    "source": "안전정보"
   },
   {
-   "id": "2023-0314-kcomwel",
-   "date": "2023-03-14",
-   "org": "foundation",
-   "type": "수상",
-   "title": "근로복지공단 2022 사회적응프로그램 최우수기관",
-   "summary": "근로복지공단 사회적응프로그램 평가에서 최우수기관으로 선정됐습니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/intro_history.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
    "id": "2023-0314-mou-kcc",
    "date": "2023-03-14",
    "org": "foundation",
@@ -3360,26 +3020,6 @@
    "summary": "",
    "url": "https://www.youtube.com/watch?v=qyinUSJS3_o",
    "source": "피플방송 재단법인 피플 (유튜브)"
-  },
-  {
-   "id": "2023-0222-army",
-   "date": "2023-02-22",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[기고] 튀르키예 강진을 보며 무엇을 해야 할 것인가",
-   "summary": "오정일 예비역 육군 소장의 기고입니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_research/r3_press.php?mode=view&number=642&page=1&b_name=army_press",
-   "source": "군 안전보건연구센터 언론보도"
-  },
-  {
-   "id": "2023-0220-army",
-   "date": "2023-02-20",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[기고] 안전을 알아야 장병을 살린다",
-   "summary": "군 안전보건연구센터 오정일 센터장의 기고입니다.",
-   "url": "https://peoplefoundation.or.kr/new/sub_research/r3_press.php?mode=view&number=641&page=1&b_name=army_press",
-   "source": "군 안전보건연구센터 언론보도"
   },
   {
    "id": "yt-36zL_teC7aA",
@@ -3492,124 +3132,14 @@
    "source": "피플앤컴 홈페이지"
   },
   {
-   "id": "2023-army-diag",
-   "date": "2023",
-   "org": "foundation",
-   "type": "소식",
-   "title": "[군안전보건연구센터] 2023년 육군 사단·여단 안전진단 개시",
-   "summary": "군 안전보건연구센터가 육군 사단·여단 안전진단을 시작했습니다.",
-   "url": "https://www.peoplefoundation.or.kr/new/sub_research/r3_index.php",
-   "source": "재단법인 피플 홈페이지"
-  },
-  {
-   "id": "pf-홍보마당-2022-11-30-0",
-   "date": "2022-11-30",
+   "id": "fdn-notice-625",
+   "date": "2022-12-24",
    "org": "foundation",
    "type": "언론보도",
-   "title": "[포럼 자료] ESG와 안전보건",
+   "title": "이사장님 BBS 불교방송 인터뷰",
    "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=612&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-10-24-0",
-   "date": "2022-10-24",
-   "org": "foundation",
-   "type": "행사",
-   "title": "제23회 미래일터안전보건포럼 보도자료",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_notice.php?mode=view&number=610&page=1&b_name=forum_notice",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-10-19-1",
-   "date": "2022-10-19",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포럼 자료] 23회 포럼 이영순 공동대표 개회사",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=608&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-10-19-2",
-   "date": "2022-10-19",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포럼 자료] 23회 포럼 백헌기 회장 인사말",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=607&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-10-19-3",
-   "date": "2022-10-19",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포럼 자료] 중소사업장 안전 디지털 전환 방안",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=606&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-10-19-4",
-   "date": "2022-10-19",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포럼 자료] 안전보건관리의 디지털 전환과 노사 참여 강화 방안",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=605&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-10-19-5",
-   "date": "2022-10-19",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포럼 자료] 사업장 안전관리의 디지털 전환 활성화 방안",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=604&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-10-19-6",
-   "date": "2022-10-19",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포럼 자료] 안전보건관리의 디지털 전환과 노동자 건강권",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=603&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-10-19-7",
-   "date": "2022-10-19",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포럼 자료] 사업장의 스마트 안전기술 활용 사례",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=602&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-10-19-8",
-   "date": "2022-10-19",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포럼 자료] 안전보건관리의 디지털 전환과 노사 참여 방안",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=601&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-10-19-9",
-   "date": "2022-10-19",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포럼 자료] 큐레이터",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=600&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
+   "url": "https://www.peoplefoundation.or.kr/new/sub_about/news_notice.php?mode=view&number=625&page=1&b_name=notice",
+   "source": "재단법인 피플 공지사항"
   },
   {
    "id": "pf-notice-597",
@@ -3620,16 +3150,6 @@
    "summary": "",
    "url": "https://www.peoplefoundation.or.kr/new/sub_about/news_notice.php?mode=view&number=597&page=1&b_name=notice",
    "source": "재단법인 피플 공지사항"
-  },
-  {
-   "id": "pf-홍보마당-2022-10-07-0",
-   "date": "2022-10-07",
-   "org": "foundation",
-   "type": "행사",
-   "title": "23회 미래일터안전보건포럼 개최 안내",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_notice.php?mode=view&number=595&page=1&b_name=forum_notice",
-   "source": "재단법인 피플 홍보마당"
   },
   {
    "id": "pf-notice-596",
@@ -3682,26 +3202,6 @@
    "source": "재단법인 피플 공지사항"
   },
   {
-   "id": "pf-홍보마당-2022-08-23-0",
-   "date": "2022-08-23",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포럼 자료] 2022년 3차 세미나 (1)",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=570&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-08-23-1",
-   "date": "2022-08-23",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포럼 자료] 2022년 3차 세미나 (2)",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=569&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
    "id": "pf-notice-561",
    "date": "2022-08-04",
    "org": "foundation",
@@ -3710,26 +3210,6 @@
    "summary": "",
    "url": "https://www.peoplefoundation.or.kr/new/sub_about/news_notice.php?mode=view&number=561&page=1&b_name=notice",
    "source": "재단법인 피플 공지사항"
-  },
-  {
-   "id": "pf-홍보마당-2022-07-20-0",
-   "date": "2022-07-20",
-   "org": "foundation",
-   "type": "행사",
-   "title": "2022년 2차 세미나 – 안전보건강조주간",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=560&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-07-20-1",
-   "date": "2022-07-20",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[연차보고서] 2022년도 2차 세미나",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=558&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
   },
   {
    "id": "pf-언론보도-2022-06-29-0",
@@ -3742,56 +3222,6 @@
    "source": "안전신문"
   },
   {
-   "id": "pf-홍보마당-2022-06-29-0",
-   "date": "2022-06-29",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[연구보고서] 21회 포럼 개회사 – 이영순 이사장",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=546&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-06-29-1",
-   "date": "2022-06-29",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[연구보고서] 21회 포럼 인사말 – 정혜선 한국안전보건단체연합회 회장",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=545&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-06-29-2",
-   "date": "2022-06-29",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[연구보고서] 21회 포럼 주제발표 – 엔데믹 시대의 사업장 보건관리",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=544&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-06-29-3",
-   "date": "2022-06-29",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[연구보고서] 21회 포럼 토론 자료",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_data.php?mode=view&number=543&page=1&b_name=forum_data",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-06-27-0",
-   "date": "2022-06-27",
-   "org": "foundation",
-   "type": "행사",
-   "title": "21회 미래일터안전보건포럼 개최 (2022.6.28, 재단법인 피플 노무빌딩)",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_press.php?mode=view&number=533&page=1&b_name=forum_column",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
    "id": "pf-홍보마당-2022-06-23-0",
    "date": "2022-06-23",
    "org": "foundation",
@@ -3799,86 +3229,6 @@
    "title": "재단법인 피플, 부천근로자건강센터와 업무협약 체결",
    "summary": "",
    "url": "https://peoplefoundation.or.kr/new/sub_about/news_notice.php?mode=view&number=537&page=1&b_name=notice",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-06-15-0",
-   "date": "2022-06-15",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[연차보고서] 제51차 재단법인 피플 이사회",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/news_photo.php?mode=view&number=531&page=1&b_name=photo",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-06-09-1",
-   "date": "2022-06-09",
-   "org": "foundation",
-   "type": "MOU",
-   "title": "미래일터연구원, 삼성생명 서울선진법인지역단과 업무협약 체결",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_research/r1_data_issue.php?mode=view&number=520&page=1&b_name=future_issue",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-06-03-0",
-   "date": "2022-06-03",
-   "org": "foundation",
-   "type": "행사",
-   "title": "21회 미래일터안전보건포럼 식순(안)",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_press.php?mode=view&number=517&page=1&b_name=forum_column",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-06-03-1",
-   "date": "2022-06-03",
-   "org": "foundation",
-   "type": "행사",
-   "title": "20회 미래일터안전보건포럼",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_press.php?mode=view&number=516&page=1&b_name=forum_column",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-05-13-0",
-   "date": "2022-05-13",
-   "org": "foundation",
-   "type": "행사",
-   "title": "19회 미래일터안전보건포럼 개최",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_press.php?mode=view&number=507&page=1&b_name=forum_column",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-05-04-0",
-   "date": "2022-05-04",
-   "org": "foundation",
-   "type": "행사",
-   "title": "18회 미래일터안전보건포럼 개최",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_press.php?mode=view&number=495&page=1&b_name=forum_column",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-04-26-0",
-   "date": "2022-04-26",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "미래일터연구원, 안전일터 조성 위한 협력에 나서",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_research/r1_data_issue.php?mode=view&number=481&page=1&b_name=future_issue",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2022-04-26-1",
-   "date": "2022-04-26",
-   "org": "foundation",
-   "type": "MOU",
-   "title": "재단법인 피플, 한국 중소기업 경영컨설팅 협동조합과 양해각서 체결",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_research/r1_data_issue.php?mode=view&number=482&page=1&b_name=future_issue",
    "source": "재단법인 피플 홍보마당"
   },
   {
@@ -3972,16 +3322,6 @@
    "source": "매일노동뉴스"
   },
   {
-   "id": "pf-홍보마당-2022-03-28-0",
-   "date": "2022-03-28",
-   "org": "foundation",
-   "type": "행사",
-   "title": "미래일터안전보건포럼 제18회 포럼 3월 31일 개최",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_forum/f1_pr_notice.php?mode=view&number=443&page=1&b_name=forum_notice",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
    "id": "pf-언론보도-2022-03-18-0",
    "date": "2022-03-18",
    "org": "foundation",
@@ -4062,16 +3402,6 @@
    "source": "재단법인 피플 공지사항"
   },
   {
-   "id": "pf-홍보마당-2022-02-26-0",
-   "date": "2022-02-26",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "일터혁신 컨설팅 지원 사업 신청 안내",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_research/r1_data_issue.php?mode=view&number=430&page=1&b_name=future_issue",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
    "id": "pf-언론보도-2022-02-24-0",
    "date": "2022-02-24",
    "org": "foundation",
@@ -4132,26 +3462,6 @@
    "source": "일요주간"
   },
   {
-   "id": "pf-홍보마당-2021-12-01-1",
-   "date": "2021-12-01",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[동영상] 불안전한 행동을 줄이는 방법",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_research/r1_data_youtube.php?mode=view&number=15&page=1&b_name=future_youtube",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2021-12-01-2",
-   "date": "2021-12-01",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[동영상] 부당해고를 당했을 때 구제를 받으려면 어떻게 해야 할까?",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_research/r1_data_youtube.php?mode=view&number=14&page=1&b_name=future_youtube",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
    "id": "pf-언론보도-2021-11-10-0",
    "date": "2021-11-10",
    "org": "foundation",
@@ -4162,36 +3472,6 @@
    "source": "국민일보"
   },
   {
-   "id": "pf-홍보마당-2021-07-15-0",
-   "date": "2021-07-15",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[동영상] 사이다안전, 배달 라이더 안전 문제! 직접 들어보았습니다 with 라이더유니온",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/news_youtube.php?mode=view&number=294&page=1&b_name=youtube",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2021-06-10-0",
-   "date": "2021-06-10",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포토] 제14회 미래일터안전보건포럼",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/news_photo.php?mode=view&number=257&page=1&b_name=photo",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
-   "id": "pf-홍보마당-2021-04-30-0",
-   "date": "2021-04-30",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "[포토] 제13회 미래일터안전보건포럼 '건설업 중대재해 예방, 첨단기술의 활용'",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/news_photo.php?mode=view&number=256&page=1&b_name=photo",
-   "source": "재단법인 피플 홍보마당"
-  },
-  {
    "id": "pf-언론보도-2021-02-23-0",
    "date": "2021-02-23",
    "org": "foundation",
@@ -4200,16 +3480,6 @@
    "summary": "2020년 미래일터안전보건포럼 주요 내용을 담은 도서입니다.",
    "url": "https://peoplefoundation.or.kr/new/sub_about/news_press.php?mode=view&number=200&page=20&b_name=column",
    "source": "재단법인 피플 언론보도"
-  },
-  {
-   "id": "pf-홍보마당-2021-01-01-0",
-   "date": "2021-01-01",
-   "org": "foundation",
-   "type": "언론보도",
-   "title": "국민취업지원제도 사업 시작 (본사·동부지사)",
-   "summary": "",
-   "url": "https://peoplefoundation.or.kr/new/sub_about/news_history.php?mode=view&number=211&page=1&b_name=history",
-   "source": "재단법인 피플 홍보마당"
   },
   {
    "id": "pf-언론보도-2020-09-09-0",
